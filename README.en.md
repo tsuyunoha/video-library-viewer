@@ -10,13 +10,9 @@ Turns a local video folder into a searchable library with covers and built-in fi
 
 ## Demo
 
-### Demo 1 - Library & Playback
+### Demo - Library & Playback
 
-![Library & Playback](docs/demo1.gif)
-
-### Demo 2 - Video Management (Change Covers, Move Files & Search)
-
-![Video Management](docs/demo2.gif)
+![Library & Playback](docs/demo.webp)
 
 ## Full Demo
 
