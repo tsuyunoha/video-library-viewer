@@ -25,7 +25,7 @@ Turns a local video folder into a searchable library with covers and built-in fi
 
 ## Download
 
-[Download Video Library Viewer](https://github.com/tsuyunoha/video_library_viewer/releases/download/v1.0.0/VideoLibraryViewer-windows-x64.zip)
+[Download Video Library Viewer](https://github.com/tsuyunoha/video-library-viewer/releases/download/v1.0.0/VideoLibraryViewer-windows-x64.zip)
 
 ## Installation
 
