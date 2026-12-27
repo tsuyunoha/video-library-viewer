@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > 這是最早的 Python 版本，已停止更新，保留作為開發紀錄。
-> 漫畫庫和影片庫已合併成新的程式，正在整理中，完成後會在這裡放上連結。
+> 漫畫庫和影片庫已合併成新的程式：[Ho-Kua-Box 好看櫃](https://github.com/tsuyunoha/ho-kua-box)
 
 [繁體中文](README.md) | [English](README.en.md)
 

@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > This is the original Python version. It is no longer updated and is kept as a development record.
-> The comic and video libraries have been merged into a new app. A link will be added here when it is released.
+> The comic and video libraries have been merged into a new app: [Ho-Kua-Box](https://github.com/tsuyunoha/ho-kua-box)
 
 [繁體中文](README.md) | [English](README.en.md)
 
